@@ -1,0 +1,286 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Anydore";
+  src: url("/fonts/Anydore.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Exotc350 Bd BT";
+  src: url("/fonts/Exotc350-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-ExtraBold.ttf") format("truetype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Poppins";
+  src: url("/fonts/Poppins-Black.ttf") format("truetype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Excel Transcript Fonts (Regular, Bold, Italic, Bold Italic) */
+@font-face {
+  font-family: "CalibriCert";
+  src: local("Calibri"), url("/fonts/calibri.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CalibriCert";
+  src: local("Calibri Bold"), url("/fonts/calibrib.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CalibriCert";
+  src: local("Calibri Italic"), url("/fonts/calibrii.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CalibriCert";
+  src: local("Calibri Bold Italic"), url("/fonts/calibriz.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TimesNewRomanCert";
+  src: local("Times New Roman"), url("/fonts/times.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TimesNewRomanCert";
+  src: local("Times New Roman Bold"), url("/fonts/timesbd.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TimesNewRomanCert";
+  src: local("Times New Roman Italic"), url("/fonts/timesi.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "TimesNewRomanCert";
+  src: local("Times New Roman Bold Italic"), url("/fonts/timesbi.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArialCert";
+  src: local("Arial"), url("/fonts/arial.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArialCert";
+  src: local("Arial Bold"), url("/fonts/arialbd.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArialCert";
+  src: local("Arial Italic"), url("/fonts/ariali.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "ArialCert";
+  src: local("Arial Bold Italic"), url("/fonts/arialbi.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CourierNewCert";
+  src: local("Courier New"), url("/fonts/cour.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CourierNewCert";
+  src: local("Courier New Bold"), url("/fonts/courbd.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CourierNewCert";
+  src: local("Courier New Italic"), url("/fonts/couri.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "CourierNewCert";
+  src: local("Courier New Bold Italic"), url("/fonts/courbi.ttf") format("truetype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* Evreghen Command Center Design System Tokens */
+:root {
+  color-scheme: light;
+  --cc-bg: #fcfaf7;
+  --cc-fg: #423d38;
+  --cc-fg-muted: #797067;
+  --cc-surface: #f3f4f6;
+  --cc-surface-soft: #edebe9;
+  --cc-surface-elevated: #ffffff;
+  --cc-border: #e3e0dd;
+  --cc-border-strong: #d1d5dc;
+  --cc-primary: #fe6e00;
+  --cc-primary-strong: #ff6b00;
+  --cc-primary-warm: #ffb74d;
+  --cc-primary-focus: #f97015;
+  --cc-on-primary: #ffffff;
+  --cc-success: #00c758;
+  --cc-warning: #edb200;
+  --cc-danger: #fb2c36;
+  --cc-info: #3080ff;
+  --cc-table-header-bg: rgba(254, 110, 0, 0.05);
+  --cc-table-header-fg: #ff6b00;
+  --cc-badge-warn-bg: #fef9c2;
+  --cc-badge-warn-fg: #874b00;
+  --cc-badge-neutral-bg: #f3f4f6;
+  --cc-badge-neutral-fg: #364153;
+  --cc-badge-info-bg: #dbeafe;
+  --cc-badge-info-fg: #1447e6;
+  --cc-badge-ok-bg: #dcfce7;
+  --cc-badge-ok-fg: #016630;
+  --cc-badge-err-bg: #fee2e2;
+  --cc-badge-err-fg: #b91c1c;
+  --cc-shadow-subtle: 0 1px 3px rgba(0, 0, 0, 0.1), 0 1px 2px rgba(0, 0, 0, 0.06);
+  --cc-shadow-raised: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --cc-shadow-dialog: 0 20px 25px rgba(0, 0, 0, 0.1), 0 8px 10px rgba(0, 0, 0, 0.04);
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+  --cc-bg: #413830;
+  --cc-fg: #fafaf9;
+  --cc-fg-muted: #b9b3ac;
+  --cc-surface: #4a423a;
+  --cc-surface-soft: #362e27;
+  --cc-surface-elevated: #524940;
+  --cc-border: rgba(255, 255, 255, 0.14);
+  --cc-border-strong: rgba(255, 255, 255, 0.24);
+  --cc-table-header-bg: rgba(254, 110, 0, 0.14);
+  --cc-table-header-fg: #ffb74d;
+  --cc-badge-warn-bg: rgba(237, 178, 0, 0.18);
+  --cc-badge-warn-fg: #fde68a;
+  --cc-badge-neutral-bg: rgba(255, 255, 255, 0.1);
+  --cc-badge-neutral-fg: #e7e5e4;
+  --cc-badge-info-bg: rgba(48, 128, 255, 0.2);
+  --cc-badge-info-fg: #bfdbfe;
+  --cc-badge-ok-bg: rgba(0, 199, 88, 0.18);
+  --cc-badge-ok-fg: #bbf7d0;
+  --cc-badge-err-bg: rgba(251, 44, 54, 0.22);
+  --cc-badge-err-fg: #fecaca;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  background-color: var(--cc-bg);
+  color: var(--cc-fg);
+  transition:
+    background-color 150ms cubic-bezier(0.4, 0, 0.2, 1),
+    color 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cc-input {
+  background-color: var(--cc-surface-elevated);
+  color: var(--cc-fg);
+  border: 1px solid var(--cc-border-strong);
+  border-radius: 6px;
+  transition: border-color 150ms cubic-bezier(0.4, 0, 0.2, 1), box-shadow 150ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.cc-input:focus {
+  outline: none;
+  border-color: var(--cc-primary-focus);
+  box-shadow: 0 0 0 2px rgba(249, 112, 21, 0.22);
+}
+
+.cc-card {
+  background-color: var(--cc-surface-elevated);
+  color: var(--cc-fg);
+  border: 1px solid var(--cc-border);
+  border-radius: 12px;
+  box-shadow: var(--cc-shadow-subtle);
+}
