@@ -13,7 +13,7 @@ export const DEFAULT_BRANCHES: BranchProfile[] = [
     ],
     skDisnakerLines: [
       "SK DINAS TENAGA KERJA",
-      "35.15.119.2023",
+      "400.7.22/4702/438.5.1/2024",
     ],
     signerName: "EKA WAHYUDI NGGOHELE",
     signerTitle: "PIMPINAN",
